@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Showcase Keeper</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="showcase" aria-label="Automated project showcase website">
+      <section class="hero slide active" data-slide="0" aria-labelledby="welcome-heading">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <p class="eyebrow">Self automated project keeper</p>
+        <h1 id="welcome-heading">Welcome</h1>
+        <p class="hero-copy">
+          A polished presentation page that automatically moves through your
+          batch details, project title, demo video, usage guide, and closing
+          message with smooth transitions.
+        </p>
+      </section>
+
+      <section class="slide split" data-slide="1" aria-labelledby="batch-heading">
+        <div>
+          <p class="eyebrow">Batch name</p>
+          <h2 id="batch-heading">Innovators Batch 2026</h2>
+          <p>
+            Keep your team identity front and center. Replace this text with
+            your actual batch, department, or class name.
+          </p>
+        </div>
+        <div class="info-card">
+          <span>01</span>
+          <strong>Team showcase</strong>
+          <p>Auto-highlight your group information without manual clicks.</p>
+        </div>
+      </section>
+
+      <section class="slide title-slide" data-slide="2" aria-labelledby="project-title">
+        <p class="eyebrow">Project title</p>
+        <h2 id="project-title">Smart Project Demonstration Portal</h2>
+        <p>
+          Use this section to present the exact name of your major project in a
+          clean, memorable way.
+        </p>
+      </section>
+
+      <section class="slide video-slide" data-slide="3" aria-labelledby="video-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Video of using the project</p>
+          <h2 id="video-heading">Watch the workflow</h2>
+        </div>
+        <div class="video-frame">
+          <video controls muted loop poster="" aria-label="Project usage demonstration video">
+            <source src="project-demo.mp4" type="video/mp4" />
+            Your browser does not support the video tag. Add your demo video as
+            <strong>project-demo.mp4</strong> in this folder.
+          </video>
+          <div class="video-placeholder">
+            <span class="play-button">▶</span>
+            <p>Add your demo file as <strong>project-demo.mp4</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide guide-slide" data-slide="4" aria-labelledby="guide-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Guide how to use the project</p>
+          <h2 id="guide-heading">Simple usage guide</h2>
+        </div>
+        <ol class="guide-list">
+          <li><span>1</span>Open the project and review the welcome screen.</li>
+          <li><span>2</span>Follow the on-screen instructions or demo video.</li>
+          <li><span>3</span>Use each feature in order and note the output.</li>
+          <li><span>4</span>Share results with your guide, batch, or evaluator.</li>
+        </ol>
+      </section>
+
+      <section class="slide thanks-slide" data-slide="5" aria-labelledby="thanks-heading">
+        <p class="eyebrow">Closing</p>
+        <h2 id="thanks-heading">Thank you</h2>
+        <p>We appreciate your time and attention.</p>
+      </section>
+
+      <nav class="controls" aria-label="Presentation controls">
+        <button type="button" id="prevBtn" aria-label="Previous slide">‹</button>
+        <div class="dots" aria-label="Slide progress"></div>
+        <button type="button" id="nextBtn" aria-label="Next slide">›</button>
+      </nav>
+
+      <div class="progress" aria-hidden="true"><span></span></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
